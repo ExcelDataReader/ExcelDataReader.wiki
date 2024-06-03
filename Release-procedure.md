@@ -12,7 +12,7 @@ Full releases are the Nugets built from the master branch. AppVeyor is configure
    - git fetch
    - git pull origin master
    - git push
-6. Editor+TortoiseGit: Bump version numbers in ExcelDataReader.csproj and ExcelDataReader.DataSet.csproj immediately, commit and push
+6. Editor: Bump version number in src/Directory.build.props immediately, commit and push
 
 NOTE: I wish to avoid the merge commit in steps 1-2 when merging master into develop - I'm sure its possible from the cmd, but haven't figured it out yet. So I use the Github UI to merge develop into master, which creates a merge commit. The merge commit brings the master ahead of develop, but is merged back to develop immediately from the cmdline in step 5.
 
